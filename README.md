@@ -23,5 +23,3 @@ Dataset source: https://raw.githubusercontent.com/krishnaik06/playstore-Dataset/
 ## Key findings
 Most apps in the dataset are free. App ratings are generally high, but some apps have no rating. Install and review counts vary greatly, with a small number of apps having very large counts. The data is a historical snapshot, so it may not match the current Play Store.
 
-## How to run
-Open `Milestone2_GooglePlay_EDA.ipynb` in Jupyter and run the cells from top to bottom. Keep `googleplaystore.csv` in the notebook’s working folder.
